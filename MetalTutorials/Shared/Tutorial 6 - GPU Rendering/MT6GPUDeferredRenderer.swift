@@ -87,7 +87,7 @@ class MT6GPUDeferredRenderer : NSObject, MTKViewDelegate {
         byteCount: MemoryLayout<MT6VertexUniforms>.stride * _vertexUniformsArray.count)
         
     _fragmentUniformsBuffer.contents().copyMemory(
-      from: &_fragmentUniformsBuffer,
+      from: &_fragmentUniforms,
       byteCount: MemoryLayout<MT6FragmentUniforms>.stride)
           
     }
